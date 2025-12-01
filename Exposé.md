@@ -10,6 +10,14 @@ Ziel dieser Bachelorarbeit ist die Konzeption und prototypische Entwicklung eine
 - dem Vergleich verschiedener Herangehensweisen 
 - dem Aufbau von Wissen über die Leistungsfähigkeit moderner LLMs im Web-Development-Kontext
 
+## Forschungsfragen 
+
+### Primäre Forschungsfrage
+Welche technischen und konzeptionellen Grenzen treten bei der Entwicklung einer LLM-basierten Browserextension innerhalb eines neunwöchigen Zeitraums auf. Wie beeinflussen sie den erreichbaren Entwicklungsstand? 
+
+### Sekundäre Forschungsfrage
+Welche aktuellen Fähigkeiten und Grenzen besitzen moderne LLMs im Kontext der Webentwicklung? 
+
 ## Relevanz des Themas
 
 Die zunehmende Integration von KI-basierten Tools in den Web-Entwicklungsprozess eröffnet neue Möglichkeiten zur Automatisierung, Effizienzsteigerung und Komponentengenerierung. <br>
