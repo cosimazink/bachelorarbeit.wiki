@@ -35,3 +35,28 @@ Das Projekt folgt einem iterativ-explorativen Vorgehen und beinhaltet sowohl tec
 - Dokumentierte Analyse verschiedener Umsetzungsvarianten 
 - Bewertung der Machbarkeit innerhalb von neun Wochen 
 
+## neun Wochen Zeitplan
+
+### 1. Meilenstein: Konzeption & wissenschaftliche Fundierung
+**Woche 1-2**
+- Literatur und Tool-Recherche 
+- Definition der Varianten/Lösungswege
+- theoretische Grundlage schaffen 
+
+### 2. Meilenstein: Proof of Concepts (PoCs) & Design
+**Woche 3-4**
+- Umsetzung der Proof of Concepts
+- Gestaltung der Anwendung 
+
+### 3. Meilenstein: Prototyping & wissenschaftliche Ausarbeitung
+**Woche 5-7**
+- Zusammenführung der PoCs zu einem funktionierenden Prototyp
+- Verschriftlichung: Bewertung des Prototyps, Beantwortung der Forschungsfragen 
+
+### 4. Meilenstein: Feinschliff, Dokumentation & Abschluss
+**Woche 8-9**
+- wissenschaftliche Ausarbeitung vervollständigen 
+- Letzte Änderungen vornehmen 
+
+## Literatur
+...
