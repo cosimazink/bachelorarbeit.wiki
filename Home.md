@@ -8,7 +8,7 @@
 ## Übersicht des Wiki
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
-- [Exposé]()
+- [Exposé](https://github.com/cosimazink/bachelorarbeit/wiki/Exposé)
 
 ### Darstellung und Design:
 
