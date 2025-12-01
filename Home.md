@@ -13,7 +13,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 
 ### Darstellung und Design:
 
-Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier]().
+Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier](https://github.com/cosimazink/bachelorarbeit/wiki/Weekly-Documentation).
 
 ## Miro-Board
 Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem [Miro-Board](https://miro.com/app/board/uXjVJplQ-zY=/).
