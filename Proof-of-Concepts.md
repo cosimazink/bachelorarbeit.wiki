@@ -58,28 +58,33 @@ Die selektierten HTML- und CSS-Informationen werden als Eingabe an ein externes 
 ## 3. Ergänzende Übergabe von JavaScript-Verhalten an das LLM
 
 ### Beschreibung
-Neben HTML- und CSS-Struktur kann das Verhalten eines UI-Elements auch durch JavaScript beeinflusst werden (z. B. bei Dropdowns, Modalen, Tabs, Buttons mit Event Listenern). Ziel dieses PoCs ist es, eine Strategie zu integrieren, mit der auch dieses Verhalten dem LLM zur Verfügung gestellt werden kann – um eine funktionsnahe Webkomponente zu generieren, nicht nur ein statisches Layout. <br>
+Neben HTML- und CSS-Struktur kann das Verhalten eines UI-Elements auch durch JavaScript beeinflusst werden. Ziel dieses PoCs ist es, eine Strategie zu integrieren, mit der auch dieses Verhalten dem LLM zur Verfügung gestellt werden kann. Damit eine funktionsnahe Webkomponente generiert werden kann, nicht nur ein statisches Layout. <br>
 
 **Es werden zwei Ansätze erprobt:** <br>
-1. Automatischer Kontextansatz: Die Extension macht keine aktive JS-Analyse, sondern liefert dem LLM über den Prompt die Anweisung, das Verhalten möglichst selbstständig zu rekonstruieren („…ergänze typische Interaktionen basierend auf dem Elementtyp“).
-2. Manueller Zusatzansatz: Der Nutzer kann über das Extension-UI optional eigenes Verhalten in Textform oder als Codefragment an das LLM übergeben (z. B. einen onclick-Handler oder eine grobe Verhaltensbeschreibung wie „öffnet ein Modal“).
-Exit-Kriterien
-Erweiterung des Prompts mit Platzhalter oder strukturiertem Zusatz für das Verhalten
-LLM liefert zusätzliches Script oder eingebundenes Verhalten im Snippet
-Benutzer können alternativ eigenes Verhalten in einem Eingabefeld ergänzen
-Ausgabe im Extension-UI zeigt HTML/CSS plus vorgeschlagenes oder integriertes JS
-Fehlerkriterien
-LLM liefert kein oder unbrauchbares Verhalten
-Ergänzter Code bricht die Darstellung
-Benutzerergänzungen werden nicht übernommen
-JS wird zwar erzeugt, aber nicht eindeutig zugewiesen
-Fallbacks
-Ausgabe ohne JS, mit Hinweis auf Limit
-Auswahl vordefinierter Interaktionsmuster zur einfachen Ergänzung
-Prompt-Anpassung mit Beispielcode als Hilfestellung
-Technologien
-Prompt Engineering (z. B. „Generate JS to toggle a class on click…“)
-Eingabemaske im Extension-UI (Textarea oder Dropdown)
-kombinierter Prompt-Aufbau (HTML/CSS + Verhaltensteil)
-optional: JSON-Promptstruktur für erweiterbare Funktionen
-LLM-basierte Validierung der Ausgabe (z. B. „explain this JS briefly“)
+1. Automatischer Kontextansatz: Die Extension macht keine aktive JS-Analyse, sondern liefert dem LLM über den Prompt die Anweisung, das Verhalten möglichst selbstständig zu rekonstruieren.
+
+2. Manueller Zusatzansatz: Der Nutzer kann über das Extension-UI optional eigenes Verhalten in Textform oder als Codefragment an das LLM übergeben.
+
+### Exit-Kriterien
+- Erweiterung des Prompts mit Platzhalter oder strukturiertem Zusatz für das Verhalten
+- LLM liefert zusätzliches Script oder eingebundenes Verhalten im Snippet
+- Benutzer können alternativ eigenes Verhalten in einem Eingabefeld ergänzen
+- Ausgabe im Extension-UI zeigt HTML/CSS plus vorgeschlagenes oder integriertes JS
+
+### Fehlerkriterien
+- LLM liefert kein oder unbrauchbares Verhalten
+- Ergänzter Code bricht die Darstellung
+- Benutzerergänzungen werden nicht übernommen
+- JS wird zwar erzeugt, aber nicht eindeutig zugewiesen
+
+### Fallbacks
+- Ausgabe ohne JS, mit Hinweis auf Limit
+- Auswahl vordefinierter Interaktionsmuster zur einfachen Ergänzung
+- Prompt-Anpassung mit Beispielcode als Hilfestellung
+
+### Technologien
+- Prompt Engineering (z. B. „Generate JS to toggle a class on click…“)
+- Eingabemaske im Extension-UI (Textarea oder Dropdown)
+- kombinierter Prompt-Aufbau (HTML/CSS + Verhaltensteil)
+- optional: JSON-Promptstruktur für erweiterbare Funktionen
+- LLM-basierte Validierung der Ausgabe (z. B. „explain this JS briefly“)
