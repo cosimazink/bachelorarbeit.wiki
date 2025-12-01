@@ -1,0 +1,25 @@
+# Willkommen zum Projekt-Wiki
+
+## Inhalt
+1. [Übersicht des Wiki](#übersicht-des-wiki)
+2. [Miro-Board](#miro-board)
+3. [Kontakt & Support](#kontakt--support)
+
+## Übersicht des Wiki
+Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
+### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
+- [Exposé]()
+
+### Darstellung und Design:
+
+Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier]().
+
+## Miro-Board
+Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem [Miro-Board](https://miro.com/app/board/uXjVJplQ-zY=/).
+
+## Kontakt & Support
+Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
+
+Betreuender Professor: Christian Noss
+[Projektseite - Christian Noss](https://cnoss.github.io/thesis/) <br>
+Entwickler: [Cosmia Hiromi Zink](https://github.com/cosimazink)
