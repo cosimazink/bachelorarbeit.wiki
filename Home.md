@@ -8,6 +8,7 @@
 ## Übersicht des Wiki
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
+- [Anforderungsanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Anforderungsanalyse)
 - [Exposé](https://github.com/cosimazink/bachelorarbeit/wiki/Exposé)
 - [Proof of Concepts](https://github.com/cosimazink/bachelorarbeit/wiki/Proof-of-Concepts)
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
