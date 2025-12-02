@@ -5,3 +5,4 @@
 - Titel und Forschungsfragen definiert
 - Erstellung des Exposés 
 - Festlegung der Proof of Concepts
+- Stakeholderanalyse, Anforderungsanalyse erstellt
