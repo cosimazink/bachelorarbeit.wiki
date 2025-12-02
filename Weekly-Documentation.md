@@ -6,3 +6,4 @@
 - Erstellung des Exposés 
 - Festlegung der Proof of Concepts
 - Stakeholderanalyse, Anforderungsanalyse erstellt
+- mögliche ADRs verfasst
