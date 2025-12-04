@@ -13,10 +13,7 @@ Ziel dieser Bachelorarbeit ist die Konzeption und prototypische Entwicklung eine
 ## Forschungsfragen 
 
 ### Primäre Forschungsfrage
-Welche technischen und konzeptionellen Grenzen treten bei der Entwicklung einer LLM-basierten Browserextension innerhalb eines neunwöchigen Zeitraums auf? Wie beeinflussen sie den erreichbaren Entwicklungsstand? 
-
-### Sekundäre Forschungsfrage
-Welche aktuellen Fähigkeiten und Grenzen besitzen moderne LLMs im Kontext der Webentwicklung? 
+Welche technischen und konzeptionellen Möglichkeiten und Grenzen bestehen bei der Entwicklung einer LLM-basierten Browserextension im Kontext der Webentwicklung? Wie beeinflussen sie den erreichbaren Entwicklungsstand? 
 
 ## Relevanz des Themas
 
