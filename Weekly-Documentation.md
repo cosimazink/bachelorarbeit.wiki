@@ -8,3 +8,4 @@
 - Stakeholderanalyse, Anforderungsanalyse erstellt
 - mögliche ADRs verfasst
 - Zielbild verfasst
+- Vergleich aktueller LLMs
