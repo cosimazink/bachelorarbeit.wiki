@@ -7,4 +7,4 @@
 - Festlegung der Proof of Concepts
 - Stakeholderanalyse, Anforderungsanalyse erstellt
 - mögliche ADRs verfasst
-- Zielbild
+- Zielbild verfasst
