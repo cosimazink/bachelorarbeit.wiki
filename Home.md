@@ -12,6 +12,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [Exposé](https://github.com/cosimazink/bachelorarbeit/wiki/Exposé)
 - [Proof of Concepts](https://github.com/cosimazink/bachelorarbeit/wiki/Proof-of-Concepts)
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
+- [Vergleich aktueller LLMs](https://github.com/cosimazink/bachelorarbeit/wiki/Large-Language-Model-im-Vergleich)
 - [Zielbild](https://github.com/cosimazink/bachelorarbeit/wiki/Zielbild)
 
 ### Darstellung und Design:
