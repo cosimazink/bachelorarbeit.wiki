@@ -14,3 +14,6 @@
 - **Negative Aspekte:** kostenpflichtig <br>
 ![CSSScan](https://github.com/user-attachments/assets/8270d08c-603d-43bc-a121-275486be6d82)
 
+## Fazit
+Es existieren bereits Browser-Erweiterungen, die per UI-Auswahl HTML- und CSS-Code extrahieren. Weitere Tools mit ähnlichem Funktionsumfang sind verfügbar, unterscheiden sich jedoch kaum.
+Erweiterungen mit KI-/LLM-Unterstützung sind aktuell selten und meist auf statisches HTML/CSS beschränkt. Die Integration dynamischer Logik oder echtes Snippet-Verständnis durch KI ist bislang kaum verbreitet. Dies macht den Ansatz des Projekts besonders relevant.
