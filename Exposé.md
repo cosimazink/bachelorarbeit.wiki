@@ -10,7 +10,7 @@ Ziel dieser Bachelorarbeit ist die Konzeption und prototypische Entwicklung eine
 - dem Vergleich verschiedener Herangehensweisen 
 - dem Aufbau von Wissen über die Leistungsfähigkeit moderner LLMs im Web-Development-Kontext
 
-## Forschungsfragen 
+## Forschungsfrage
 
 Welche technischen und konzeptionellen Möglichkeiten und Grenzen bestehen bei der Entwicklung einer LLM-basierten Browserextension im Kontext der Webentwicklung? Wie beeinflussen sie den erreichbaren Entwicklungsstand? 
 
