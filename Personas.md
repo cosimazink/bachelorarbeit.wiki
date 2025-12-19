@@ -1,4 +1,6 @@
 ## Jonas Pfeiffer
+<img width="400" alt="Jonas-Pfeiffer-Persona" src="https://github.com/user-attachments/assets/32047717-91ab-4959-b82a-561ebe39b5f6" />
+
 - Alter: 29
 - Geschlecht: Männlich
 - Job Titel: Frontend-Engineer
