@@ -27,6 +27,8 @@ Motivation:
 Laila möchte Bestandteile aus realen Interfaces visuell erfassen, um diese für Präsentationen oder Designsysteme zu dokumentieren. Da sie nicht regelmäßig programmiert, helfen ihr anschauliche Code-Ausgaben, um die technische Umsetzung besser einordnen zu können.
 
 ## Cem Kaya
+<img width="400" alt="Cem-Kaya-Persona" src="https://github.com/user-attachments/assets/1c367fa9-0ec6-47d7-98f6-7e7ef6d6baf8" />
+
 - Alter: 22
 - Geschlecht: Männlich
 - Job Titel: Webdesign-Praktikant
