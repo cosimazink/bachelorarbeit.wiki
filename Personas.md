@@ -13,6 +13,8 @@ Motivation:
 Jonas arbeitet täglich mit großen Designsystemen und möchte repetitive UI-Elemente schneller übernehmen und anpassen. Er sucht nach einem Tool, mit dem er funktionale Snippets direkt aus vorhandenen Webseiten extrahieren kann.
 
 ## Laila Sen
+<img width="400" alt="Laila-Sen-Persona" src="https://github.com/user-attachments/assets/d1f94841-4b01-42d5-8791-0122691dc459" />
+
 - Alter: 34
 - Geschlecht: Weiblich
 - Job Titel: UX-/UI-Designerin
