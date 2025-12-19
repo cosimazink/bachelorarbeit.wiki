@@ -41,6 +41,8 @@ Motivation:
 Cem sucht nach Tools, mit denen er Webseiten schneller analysieren und verstehen kann. Er möchte per Klick sehen, wie Elemente aufgebaut sind, nicht nur visuell, sondern auch im zugrunde liegenden Code. Besonders wichtig ist ihm ein direkter Lerneffekt.
 
 ## Marina Schütz
+<img width="400" alt="Marina-Schuetz-Persona" src="https://github.com/user-attachments/assets/be37f823-0247-4195-871e-856d0539f4ce" />
+
 - Alter: 38
 - Geschlecht: Weiblich
 - Job Titel: Produktmanagerin einer Designagentur
