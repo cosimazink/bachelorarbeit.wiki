@@ -55,6 +55,8 @@ Motivation:
 Marina will sicherstellen, dass ihr Team effizient mit bestehenden UI-Elementen arbeitet. Sie sucht nach Tools, die bei der Pflege des Designsystems helfen – idealerweise durch automatische Extraktion bestehender Komponenten mit klarem, wiederverwendbarem Code.
 
 ## Pavel Dimitrov
+<img width="400" alt="Pavel-Dimitrov-Persona" src="https://github.com/user-attachments/assets/d901fc43-e870-4683-b9bd-2fcc9b1be04b" />
+
 - Alter: 45
 - Geschlecht: Männlich
 - Job Titel: Technischer Leiter bei einem KI-Startup
