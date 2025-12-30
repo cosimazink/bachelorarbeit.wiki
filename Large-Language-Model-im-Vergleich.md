@@ -26,7 +26,7 @@ _Beim hovern über das Element wird das Element leicht hervorgehoben und ein wei
 - Extrahierter Code der Browsererweiterung
 
 <img width="600" alt="Original" src="https://github.com/user-attachments/assets/86c6827d-fb83-40b5-94a4-8b189878f508" />
-Original Element
+<br> Original Element
 
 ## Beobachtung pro Modell
 ### GPT-5.2 
