@@ -1,6 +1,6 @@
 # Machbarkeitsanalyse und prototypische Entwicklung einer Browsererweiterung zur LLM-basierten Extraktion und Rekonstruktion von UI-Elementen
 
-## Thema und Zielsetzung
+## Thema und Zielsetzung 
 
 Ziel dieser Bachelorarbeit ist die Konzeption und prototypische Entwicklung einer Browsererweiterung, mit der Nutzer ein beliebiges UI-Element auf einer Webseite auswählen können. Das Element wird automatisch analysiert und dessen HTML- und CSS-Struktur wird an ein Large Language Model (LLM) übergeben. Darauf basierend generiert das LLM ein Code-Snippet oder eine Webkomponente, die dem ausgewählten Element möglichst genau entspricht. <br>
 
