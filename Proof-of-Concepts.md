@@ -22,11 +22,13 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 - Automatische Auswahl von Elternkomponente bei tief verschachtelten DOMs
 
 ### Technologien
-- JavaScript und DOM APIs
-- Content Scripts in Manifest v3
-- CSS zur visuellen Hervorhebung ausgewählter Elemente
-- Messaging zwischen Content Script und Extension-Popup
-- Nutzung von `getComputedStyle()` zur Ermittlung von Basis-Styles
+- Chrome Extension (Manifest V3)
+- Content Scripts zur Interaktion mit dem DOM der besuchten Webseite
+- DOM- und CSSOM-APIs (`getComputedStyle`, `cloneNode`)
+- Chrome Extension APIs
+- Messaging (`chrome.runtime`, `chrome.tabs`)
+- Persistenz (`chrome.storage.local`)
+- HTML / CSS / Vanilla JavaScript
 
 ## 2. Übergabe an und Kommunikation mit einem LLM
 ### Beschreibung
