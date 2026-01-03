@@ -9,7 +9,7 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 - Aktivierung und Deaktivierung des Select Modes über die Extension
 - Visuelles Feedback beim Überfahren und Auswählen von DOM-Elementen
 - Eindeutige Auswahl eines Elements (inkl. Zugriff auf HTML-Struktur)
-- Übergabe der ausgewählten Komponente an nachfolgende Module
+- Übergabe der Auswahl in Form eines strukturierten Payloads an nachfolgende Module
 
 ### Fehlerkriterien
 - Keine oder fehlerhafte Hervorhebung bei Hover
@@ -17,16 +17,16 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 - DOM-Element nicht erreichbar oder durch Shadow DOM blockiert
 - Ausgewähltes Element nicht an nächsten Prozess übergebbar
 
-### Fallbacks
+### Fallbacks (konzeptionell)
 - Timeout oder Reset-Funktion bei fehlerhafter Auswahl
-- Scrollverriegelung zur besseren Auswahl bei großen Seiten
 - Automatische Auswahl von Elternkomponente bei tief verschachtelten DOMs
 
 ### Technologien
-- JavaScript / DOM APIs
-- content_script in Manifest v3
-- CSS für Hover-Styling
-- Messaging zwischen content_script und popup
+- JavaScript und DOM APIs
+- Content Scripts in Manifest v3
+- CSS zur visuellen Hervorhebung ausgewählter Elemente
+- Messaging zwischen Content Script und Extension-Popup
+- Nutzung von `getComputedStyle()` zur Ermittlung von Basis-Styles
 
 ## 2. Übergabe an und Kommunikation mit einem LLM
 ### Beschreibung
