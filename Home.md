@@ -9,10 +9,15 @@
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
 - [Anforderungsanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Anforderungsanalyse)
+- [Architecture Decision Records](https://github.com/cosimazink/bachelorarbeit/wiki/Architecture-Decision-Records)
+- [Concept Map](https://github.com/cosimazink/bachelorarbeit/wiki/Concept-Map)
 - [Exposé](https://github.com/cosimazink/bachelorarbeit/wiki/Exposé)
+- [LLM im Vergleich](https://github.com/cosimazink/bachelorarbeit/wiki/Large-Language-Model-im-Vergleich)
+- [Marktrecherche](https://github.com/cosimazink/bachelorarbeit/wiki/Marktrecherche)
+- [Personas](https://github.com/cosimazink/bachelorarbeit/wiki/Personas)
 - [Proof of Concepts](https://github.com/cosimazink/bachelorarbeit/wiki/Proof-of-Concepts)
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
-- [Vergleich aktueller LLMs](https://github.com/cosimazink/bachelorarbeit/wiki/Large-Language-Model-im-Vergleich)
+- [User Flow](https://github.com/cosimazink/bachelorarbeit/wiki/User-Flow)
 - [Zielbild](https://github.com/cosimazink/bachelorarbeit/wiki/Zielbild)
 
 ### Darstellung und Design:
