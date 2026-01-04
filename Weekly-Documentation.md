@@ -1,6 +1,6 @@
 # Weekly Documentation
 
-## 1. Kalenderwoche:
+## 1. KW
 - Concept Map erstellt
 - Titel und Forschungsfragen definiert
 - Erstellung des Exposés 
@@ -12,3 +12,7 @@
 - User Flow erstellt
 - Marktrecherche durchgeführt
 - Personas festgelegt
+
+## 2. KW
+- POC-01 Select Mode 
+- POC-02 LLM handoff
