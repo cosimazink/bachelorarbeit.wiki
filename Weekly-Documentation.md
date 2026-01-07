@@ -16,3 +16,4 @@
 ## 2. KW
 - POC-01 Select Mode umgesetzt
 - POC-02 LLM handoff umgesetzt
+- Prompt Optimierung 
