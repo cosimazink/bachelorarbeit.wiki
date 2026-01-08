@@ -18,10 +18,10 @@
 4.1 User Flow
 4.2 Architektur der Extension
 4.3 Technische Umsetzung 
-> Selektion im DOM
-> Übermittlung an das LLM (Prompting, mögliche Parameter)
-> Code-Generierung und Ergebnisanzeige (Snippet oder Webkomponente)
-> Umgang mit JS-Funktionalität (manuell ergänzt oder beschrieben)
+> - Selektion im DOM
+> - Übermittlung an das LLM (Prompting, mögliche Parameter)
+> - Code-Generierung und Ergebnisanzeige (Snippet oder Webkomponente)
+> - Umgang mit JS-Funktionalität (manuell ergänzt oder beschrieben)
 
 ## 5. Ergebnisse und Reflexion
 5.1 Erreichte Funktionalität und Grenzen
