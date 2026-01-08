@@ -17,9 +17,9 @@ Alle Modelle erhielten **denselben Prompt** sowie einen **Screenshot des Origina
 Zusätzlich wurde ein strukturierter JSON-Payload übergeben, der Basis-Styles, das originale HTML sowie Kontextinformationen (Parent-Element, Klassen, Tag-Namen) enthielt. Außerdem erhielten alle Modelle eine Beschreibung zum Verhalten des Elements, welche von dem Nutzer der Browsererweiterung stammen könnte.
 
 ### Verwendeter Prompt
-_Erstelle eine Webkomponente in Vanilla JavaScript, die auf einem gegebenen HTML-Input-Element basiert. Die Komponente soll visuell möglichst nah am Original bleiben._ <br>
+> _Erstelle eine Webkomponente in Vanilla JavaScript, die auf einem gegebenen HTML-Input-Element basiert. Die Komponente soll visuell möglichst nah am Original bleiben._ <br>
 
-_Beim hovern über das Element wird das Element leicht hervorgehoben und ein weißer Schatten entsteht._ <br>
+> _Beim hovern über das Element wird das Element leicht hervorgehoben und ein weißer Schatten entsteht._ <br>
 
 ### Anhang:
 - Screenshot des Original-Elements 
