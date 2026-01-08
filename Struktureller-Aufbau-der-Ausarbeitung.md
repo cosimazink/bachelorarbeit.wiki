@@ -8,6 +8,7 @@
 2.1 Fachlicher Kontext
 > - Large Language Models (Codegenerierung mit LLMs im Webkontext, Prompts) <br>
 > - Technische Grundlagen von Browsererweiterungen <br>
+
 2.2 Relevanz/Motivation <br>
 2.3 Marktanalyse <br>
 
