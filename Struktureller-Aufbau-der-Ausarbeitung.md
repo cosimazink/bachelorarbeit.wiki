@@ -46,6 +46,9 @@
 > - Wie wurde der Test aufgebaut, und warum gerade so?
 > - Was hat der Vergleich über die Stärken und Schwächen der Modelle gezeigt?
 
+Quellen: 
+- [Studie - Vergleich von LLMs](https://doi.org/10.3390/app142110048) (2024, zu alte Modelle?)
+
 5.3 Konzeptionelle Entscheidungen <br>
 > - Welche Faktoren beim Prompting machen die Ergebnisse besser oder schlechter?
 > - Prompt-Qualität entscheidend für Ergebnis
