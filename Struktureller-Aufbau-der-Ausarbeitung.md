@@ -27,6 +27,7 @@
 > - Code-Generierung und Ergebnisanzeige (Snippet oder Webkomponente)
 > - Umgang mit JS-Funktionalität (manuell ergänzt oder beschrieben)
 > - Erreichte Funktionalität und Grenzen
+
 5.2 Konzeptionelle Erkenntnisse <br>
 > - Was habe ich über den Umgang mit LLMs und Prompting gelernt?
 > - Prompt-Qualität entscheidend für Ergebnis
