@@ -57,3 +57,5 @@
 6.1 Einordnung der Ergebnisse <br>
 6.3 Grenzen der Arbeit und Reflexion <br>
 > - Wie könnten Folgeprojekte oder Weiterentwicklungen aussehen?
+> - Nutzer kann wählen, welche CSS-Eigenschaften in Code-Generierung einfließen
+> - Vorschau des nachgebauten UI-Elements
