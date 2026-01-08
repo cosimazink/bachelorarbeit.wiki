@@ -24,7 +24,7 @@
 3.1 Vorgehensweise (Proof-of-Concepts, Kanban, Meilensteine...) <br>
 3.2 Abgrenzungen und Einschränkungen (Machbarkeit in 9 Wochen) <br>
 > - Was war von Anfang an nicht eingeplant?
-> - Welche Entscheidungen wurden aus praktischen Gründen getroffen?
+> - Geplante und nicht geplante Funktionen (wirkliche Umsetzung in 5.1)
 > - Wo habe ich Komplexität bewusst reduziert und warum?
 
 ## 4. Modelle
@@ -40,12 +40,17 @@
 > - Übermittlung an das LLM (Prompting, mögliche Parameter)
 > - Code-Generierung und Ergebnisanzeige (Snippet oder Webkomponente)
 > - Umgang mit JS-Funktionalität (manuell ergänzt oder beschrieben)
-> - Erreichte Funktionalität und Grenzen
 
-5.2 Konzeptionelle Erkenntnisse <br>
-> - Was habe ich über den Umgang mit LLMs und Prompting gelernt?
-> - Welche Faktoren machen die Ergebnisse besser oder schlechter?
+5.2 Vergleich und Auswahl des LLMs
+> - Welche Anforderungen an das LLM waren für meine Anwendung entscheidend?
+> - Wie wurde der Test aufgebaut, und warum gerade so?
+> - Was hat der Vergleich über die Stärken und Schwächen der Modelle gezeigt?
+
+5.3 Konzeptionelle Entscheidungen <br>
+> - Welche Faktoren beim Prompting machen die Ergebnisse besser oder schlechter?
 > - Prompt-Qualität entscheidend für Ergebnis
+> - Vordefinierten Prompt wählen & Manuelles Ergänzen des Prompts
+> - Bestimmte Antwortformate (Codeblöcke)
 > - Designentscheidungen
 
 ## 6. Fazit und Ausblick
