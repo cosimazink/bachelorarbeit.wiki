@@ -11,6 +11,8 @@
 > - Large Language Models (Codegenerierung mit LLMs im Webkontext, Prompts (nur allgemein definieren)) <br>
 > - Technische Grundlagen von Browsererweiterungen <br>
 
+- [ChatGPT in Softwareprojekten: mit KI Codequalität, Anforderungen und Dokumentation verbessern](https://content-select.com/de/portal/media/view/66cc3b99-27bc-412d-a949-4d55ac1b0006?forceauth=1)
+
 ### 2.2 Relevanz/Motivation
 > - Warum ist der Einsatz von LLMs im Frontend-Kontext spannend?
 > - Welche Entwicklungstrends oder Bedürfnisse greife ich auf?
