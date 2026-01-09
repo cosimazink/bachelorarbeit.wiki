@@ -55,6 +55,8 @@
 > - Bestimmte Antwortformate (Codeblöcke)
 > - Designentscheidungen
 
+- [Prompt Engineering](https://doi.org/10.1007/978-3-031-82062-5_7)
+
 ## 6. Fazit und Ausblick
 ### 6.1 Einordnung der Ergebnisse
 ### 6.3 Grenzen der Arbeit und Reflexion
