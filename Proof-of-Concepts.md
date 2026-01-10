@@ -31,31 +31,34 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 - HTML / CSS / Vanilla JavaScript
 
 ## 2. Übergabe an und Kommunikation mit einem LLM
+
 ### Beschreibung
-Die selektierten HTML- und CSS-Informationen werden als Eingabe an ein externes Large Language Model (LLM) übergeben (GPT-5.2). Ziel ist es, auf Basis dieser strukturellen Informationen ein Snippet oder eine Webkomponente zu generieren, die dem Originalelement möglichst nahekommt. Die Kommunikation mit dem Modell erfolgt über einen API-Call mit vorbereiteten Prompts.
+Basierend auf der DOM-Auswahl aus POC 1 werden HTML-, CSS- und Kontextinformationen als strukturierter Payload an ein externes Large Language Model (GPT-5.2) übergeben. Ziel ist es, eine visuell möglichst originalgetreue Webkomponente zu erzeugen. Die Kommunikation erfolgt über eine lokal laufende Server-API, welche den Prompt und Payload an das Modell sendet und die Antwort strukturiert zurückliefert.
 
 ### Exit-Kriterien
-- HTML- und CSS-Daten werden korrekt extrahiert
-- API-Key-Verwaltung und Kommunikation mit dem LLM funktioniert
-- Modellantwort enthält vollständiges Snippet / Webkomponente
-- Antwort wird im UI der Extension korrekt dargestellt
+- Integration eines API-Calls zur Übergabe von Prompt und Payload an GPT-5.2
+- Auswahl zwischen zwei Prompt-Presets im UI (Snippet oder Webkomponente)
+- Modellantwort wird im Extension-UI als Codefeld angezeigt
+- Erfolgreiches Parsen und Anzeigen des JSON-Antwortformats { code: string }
 
 ### Fehlerkriterien
-- Kein oder fehlerhafter API-Response
-- Zeitüberschreitung / Instabilität beim Modellzugriff
-- Modellantwort ist unvollständig oder nicht formatierbar
-- Keine Rückmeldung im Interface bei Fehlern
+- Keine oder fehlerhafte Modellantwort (leere oder ungültige Antwort)
+- Fehlerhafte API-Kommunikation (Timeouts, Netzwerkfehler)
+- Payload wird nicht korrekt übertragen (fehlende oder falsche Struktur)
+- UI zeigt keine Rückmeldung bei Fehlern oder leerer Antwort
 
-### Fallbacks
-- Wiederholungsversuch bei API-Timeout
-- Anzeige eines vereinfachten Codes statt vollständiger Komponente
-- Platzhalterausgabe bei Modellversagen
+### Fallbacks (konzeptionell)
+- Mehrfache Retry-Logik bei API-Fehlschlägen
+- Fehleranzeige mit Feedback im UI
+- Validierung der Modellantwortstruktur (strict schema enforcement)
 
 ### Technologien
-- OpenAI API / Claude / anderes LLM-API
-- Fetch/Axios für HTTP-Requests
-- Prompt Engineering (Test-Prompts)
-- optional: Retry-Logik / API-Ratelimit-Handling
+- GPT-5.2 (OpenAI API mit Structured Output)
+- Lokaler Proxy-Server mit Express (Node.js)
+- JSON-basiertes Messaging zwischen Frontend und API
+- UI-Logik in popup.js zur Auswahl und Anzeige
+- Dynamische Prompt-Generierung basierend auf Presets
+- Persistenz über `chrome.storage.local` zur Zwischenspeicherung des Payloads
 
 ## 3. Ergänzende Übergabe von JavaScript-Verhalten an das LLM
 
