@@ -47,7 +47,7 @@ Basierend auf der DOM-Auswahl aus POC 1 werden HTML-, CSS- und Kontextinformatio
 - Payload wird nicht korrekt übertragen (fehlende oder falsche Struktur)
 - UI zeigt keine Rückmeldung bei Fehlern oder leerer Antwort
 
-### Fallbacks (konzeptionell)
+### Fallbacks
 - Mehrfache Retry-Logik bei API-Fehlschlägen
 - Fehleranzeige mit Feedback im UI
 - Validierung der Modellantwortstruktur (strict schema enforcement)
