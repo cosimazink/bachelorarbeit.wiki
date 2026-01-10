@@ -32,7 +32,7 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 
 ## 2. Übergabe an und Kommunikation mit einem LLM
 ### Beschreibung
-Die selektierten HTML- und CSS-Informationen werden als Eingabe an ein externes Large Language Model (LLM) übergeben (z. B. GPT-4 via API). Ziel ist es, auf Basis dieser strukturellen Informationen ein Snippet oder eine Webkomponente zu generieren, die dem Originalelement möglichst nahekommt. Die Kommunikation mit dem Modell erfolgt über einen API-Call mit vorbereiteten Prompts.
+Die selektierten HTML- und CSS-Informationen werden als Eingabe an ein externes Large Language Model (LLM) übergeben (GPT-5.2). Ziel ist es, auf Basis dieser strukturellen Informationen ein Snippet oder eine Webkomponente zu generieren, die dem Originalelement möglichst nahekommt. Die Kommunikation mit dem Modell erfolgt über einen API-Call mit vorbereiteten Prompts.
 
 ### Exit-Kriterien
 - HTML- und CSS-Daten werden korrekt extrahiert
