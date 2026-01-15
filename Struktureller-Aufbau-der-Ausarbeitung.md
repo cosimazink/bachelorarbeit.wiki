@@ -30,7 +30,7 @@
 > - Geplante und nicht geplante Funktionen (wirkliche Umsetzung in 5.1)
 > - Wo habe ich Komplexität bewusst reduziert und warum?
 > - Einschränkung: keine Erprobung durch echte Nutzer
-> - Sicherheitsmaßnahmen nicht beachtet, außer "system"-Rolle stark eingeschränkt (z.B. Blacklist für typische Injection-Phrasen)
+> - Sicherheitsmaßnahmen nicht beachtet, außer "system"-Rolle stark eingeschränkt (z.B. Blacklist für typische Injection-Phrasen, Allowlist/Blocklist (network Calls verhindern))
 
 ## 4. Modelle
 ### 4.1 User Flow 
