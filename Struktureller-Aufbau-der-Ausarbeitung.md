@@ -47,6 +47,7 @@
 > - Umgang mit JS-Funktionalität (manuell ergänzt oder beschrieben)
 
 ### 5.2 Vergleich und Auswahl des LLMs
+> - Anhand welcher Kriterien wurden die LLMs verglichen?
 > - Welche Anforderungen an das LLM waren für meine Anwendung entscheidend?
 > - Wie wurde der Test aufgebaut, und warum gerade so?
 > - Was hat der Vergleich über die Stärken und Schwächen der Modelle gezeigt?
