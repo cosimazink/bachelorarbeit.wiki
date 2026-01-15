@@ -7,9 +7,10 @@
 1.4 Aufbau der Arbeit <br>
 
 ## 2. Theoretischer Hintergrund
-### 2.1 Fachlicher Kontext
-> - Large Language Models (Codegenerierung mit LLMs im Webkontext, Prompts (nur allgemein definieren)) <br>
-> - Technische Grundlagen von Browsererweiterungen <br>
+### 2.1 Technische Grundlagen von Browsererweiterungen
+### 2.2 Large Language Models
+> - Codegenerierung mit LLMs im Webkontext
+> - Prompts (nur allgemein definieren)
 
 - [ChatGPT in Softwareprojekten: mit KI Codequalität, Anforderungen und Dokumentation verbessern](https://content-select.com/de/portal/media/view/66cc3b99-27bc-412d-a949-4d55ac1b0006?forceauth=1)
 
