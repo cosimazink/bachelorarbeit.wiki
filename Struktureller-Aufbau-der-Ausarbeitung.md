@@ -36,7 +36,9 @@
 ### 4.2 Architektur der Extension 
 > - Welche Daten fließen, wann und wohin?
 
-## 5. Ergebnisse und Reflexion
+## 5. Ergebnisse und Bewertung
+> - einzelne Aspekte bewerten, nicht alles zusammen 
+
 ### 5.1 Technische Umsetzung 
 > - Was konnte technisch realisiert werden und was nicht?
 > - Abgrenzungen und Einschränkungen (erneut aufgreifen)
