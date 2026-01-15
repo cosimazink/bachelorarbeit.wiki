@@ -28,6 +28,7 @@
 > - Was war von Anfang an nicht eingeplant?
 > - Geplante und nicht geplante Funktionen (wirkliche Umsetzung in 5.1)
 > - Wo habe ich Komplexität bewusst reduziert und warum?
+> - Einschränkung: keine Erprobung durch echte Nutzer
 
 ## 4. Modelle
 ### 4.1 User Flow 
