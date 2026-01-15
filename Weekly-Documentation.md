@@ -16,4 +16,12 @@
 ## 2. KW
 - POC-01 Select Mode umgesetzt
 - POC-02 LLM handoff umgesetzt
-- Prompt Optimierung 
+- POC-03 js handover
+- Vergleich der LLM
+- Befassung mit Prompt Engineering 
+- Struktur der Arbeit festgelegt
+
+## 3. KW
+- Struktur der Arbeit überarbeitet
+- Prompt Optimierung in Bezug auf Sicherheit
+- 
