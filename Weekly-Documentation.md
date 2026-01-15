@@ -23,5 +23,4 @@
 
 ## 3. KW
 - Struktur der Arbeit überarbeitet
-- Prompt Optimierung in Bezug auf Sicherheit
-- 
+- Prompt Optimierung (Sicherheit/Qualität)
