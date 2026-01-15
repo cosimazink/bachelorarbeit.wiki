@@ -49,7 +49,7 @@
 ### 5.2 Vergleich und Auswahl des LLMs
 > - Anhand welcher Kriterien wurden die LLMs verglichen?
 > - Welche Anforderungen an das LLM waren für meine Anwendung entscheidend?
-> - Wie wurde der Test aufgebaut, und warum gerade so? (mein eigener Test)
+> - Wie wurde der Test aufgebaut, und warum gerade so? (eigener Test)
 > - Was hat der Vergleich über die Stärken und Schwächen der Modelle gezeigt?
 
 - [Studie - Vergleich von LLMs](https://doi.org/10.3390/app142110048) (2024, zu alte Modelle?)
