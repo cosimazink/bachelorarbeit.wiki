@@ -39,6 +39,7 @@
 ## 5. Ergebnisse und Reflexion
 ### 5.1 Technische Umsetzung 
 > - Was konnte technisch realisiert werden und was nicht?
+> - Abgrenzungen und Einschränkungen (erneut aufgreifen)
 > - Welche Workarounds oder Alternativen gab es?
 > - Selektion im DOM
 > - Übermittlung an das LLM (Prompting, mögliche Parameter)
