@@ -9,7 +9,7 @@
 5. Die Extension muss die vom LLM erzeugten Code-Snippets (HTML, CSS, ggf. JS) empfangen und dem Nutzer in strukturierter Form anzeigen.
 6. Die Extension muss Nutzern ermöglichen, zusätzliches Verhalten (z. B. in Textform oder als JS-Code) optional an das LLM mitzugeben.
 7. Die Extension muss Nutzern ermöglichen, den generierten Code als Text zu kopieren.
-8. Die Extension soll eine Vorschau des generierten Elements anzeigen.
+8. Die Extension soll eine Vorschau des generierten Codes anzeigen.
 9. Die Extension soll auf Nutzereingaben wie Prompterweiterung oder Wiederholung einer Anfrage reagieren können.
 10. Die Extension soll dem Nutzer bei fehlgeschlagener LLM-Antwort eine verständliche Fehlermeldung anzeigen.
 11. Die Extension soll über ein eigenes Popup oder ein Seitenpanel steuerbar sein.
