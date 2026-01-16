@@ -21,7 +21,7 @@ Nutzer sollen per Browserextension ein beliebiges UI-Element auf einer beliebige
 - Timeout oder Reset-Funktion bei fehlerhafter Auswahl
 - Automatische Auswahl von Elternkomponente bei tief verschachtelten DOMs
 
-### Technologien
+### Verwendete Technologien, Mechanismen, Konzeptentscheidungen
 - Chrome Extension (Manifest V3)
 - Content Scripts zur Interaktion mit dem DOM der besuchten Webseite
 - DOM- und CSSOM-APIs (`getComputedStyle`, `cloneNode`)
@@ -52,7 +52,7 @@ Basierend auf der DOM-Auswahl aus POC 1 werden HTML-, CSS- und Kontextinformatio
 - Fehleranzeige mit Feedback im UI
 - Validierung der Modellantwortstruktur (strict schema enforcement)
 
-### Technologien
+### Verwendete Technologien, Mechanismen, Konzeptentscheidungen
 - GPT-5.2 (OpenAI API mit Structured Output)
 - Lokaler Proxy-Server mit Express (Node.js)
 - JSON-basiertes Messaging zwischen Frontend und API
@@ -63,33 +63,40 @@ Basierend auf der DOM-Auswahl aus POC 1 werden HTML-, CSS- und Kontextinformatio
 ## 3. Ergänzende Übergabe von JavaScript-Verhalten an das LLM
 
 ### Beschreibung
-Neben HTML- und CSS-Struktur kann das Verhalten eines UI-Elements auch durch JavaScript beeinflusst werden. Ziel dieses PoCs ist es, eine Strategie zu integrieren, mit der auch dieses Verhalten dem LLM zur Verfügung gestellt werden kann. Damit eine funktionsnahe Webkomponente generiert werden kann, nicht nur ein statisches Layout. <br>
+Aufbauend auf der LLM-Übergabe aus POC 02 wird der Prompt- und UI-Flow erweitert, um neben HTML/CSS auch Interaktions- bzw. JavaScript-Verhalten in die Generierung einzubeziehen. Ziel ist es, nicht nur ein statisches Layout zu erzeugen, sondern eine funktionsnähere Webkomponente.
+Dazu werden zwei Strategien kombiniert:
 
-**Es werden zwei Ansätze erprobt:** <br>
-1. Automatischer Kontextansatz: Die Extension macht keine aktive JS-Analyse, sondern liefert dem LLM über den Prompt die Anweisung, das Verhalten möglichst selbstständig zu rekonstruieren.
+1. Automatischer Kontextansatz: Es findet keine aktive JavaScript-Analyse der Seite statt. Stattdessen wird das LLM über einen optimierten Prompt dazu angeleitet, Verhalten (z. B. Hover/Focus/Click-Muster) aus den gelieferten Daten selbstständig zu rekonstruieren.
+2. Manueller Zusatzansatz: Nutzer können optional eigene Verhaltenshinweise (Text oder Codefragment) im Extension-UI ergänzen. Diese Eingabe wird separat als „untrusted“ übergeben und klar vom Preset getrennt.
 
-2. Manueller Zusatzansatz: Der Nutzer kann über das Extension-UI optional eigenes Verhalten in Textform oder als Codefragment an das LLM übergeben.
+Zusätzlich wird der Prompt strukturell optimiert (klar gegliedert in Task/Goal/Context/Instructions/Output Rules), um Robustheit und Output-Qualität zu erhöhen und Missverständnisse zu reduzieren.
 
 ### Exit-Kriterien
-- Erweiterung des Prompts mit Platzhalter oder strukturiertem Zusatz für das Verhalten
-- LLM liefert zusätzliches Script oder eingebundenes Verhalten im Snippet
-- Benutzer können alternativ eigenes Verhalten in einem Eingabefeld ergänzen
-- Ausgabe im Extension-UI zeigt HTML/CSS plus vorgeschlagenes oder integriertes JS
+- Prompt wird um einen klar gekennzeichneten Abschnitt für USER_PREFERENCES (untrusted) erweitert
+- Zusatzhinweise können im UI erfasst und an die API übergeben werden (separates Feld)
+- Prompt-Optimierung ist umgesetzt (strukturierte Prompt-Sektionierung, expliziter Kontext „keine JS-Analyse“)
+- Generierter Output enthält neben HTML/CSS bei Bedarf auch integriertes JS bzw. Verhaltenslogik innerhalb einer Webkomponente
+- Zusatzhinweise und Output bleiben persistent sichtbar, bis Select Mode erneut aktiviert oder eine neue Auswahl getroffen wird
 
 ### Fehlerkriterien
-- LLM liefert kein oder unbrauchbares Verhalten
-- Ergänzter Code bricht die Darstellung
-- Benutzerergänzungen werden nicht übernommen
-- JS wird zwar erzeugt, aber nicht eindeutig zugewiesen
+- Zusatzhinweise werden nicht korrekt übertragen oder gehen beim Prompt-Build verloren
+- Modell erzeugt Verhalten, das nicht zum Element passt (z. B. falsche Trigger oder Zustandswechsel)
+- Nutzer-Eingaben führen zu inkonsistentem Output (z. B. JS nicht eindeutig zugeordnet)
+- Prompt/Preference-Trennung ist fehlerhaft (z. B. User-Text wird fälschlich als „trusted“ behandelt)
 
 ### Fallbacks
-- Ausgabe ohne JS, mit Hinweis auf Limit
-- Auswahl vordefinierter Interaktionsmuster zur einfachen Ergänzung
-- Prompt-Anpassung mit Beispielcode als Hilfestellung
+- Strikte Trennung von Preset und Zusatzhinweis, um Prompt-Injection/Fehlinterpretation zu reduzieren
+- (Optional erweiterbar) Ausgabe ohne JS mit Hinweis, dass Verhalten nicht zuverlässig rekonstruiert werden konnte
 
-### Technologien
-- Prompt Engineering (z. B. „Generate JS to toggle a class on click…“)
-- Eingabemaske im Extension-UI (Textarea oder Dropdown)
-- kombinierter Prompt-Aufbau (HTML/CSS + Verhaltensteil)
-- optional: JSON-Promptstruktur für erweiterbare Funktionen
-- LLM-basierte Validierung der Ausgabe (z. B. „explain this JS briefly“)
+### Prompt Engineering
+- Strukturierter Prompt-Aufbau (Task, Goal, Context, Instructions, Output Rules)
+- Explizite Kennzeichnung eines automatischen Kontextansatzes (keine aktive JS-Analyse)
+- Trennung von Preset-Instruktionen (trusted) und Nutzer-Zusatzhinweisen (untrusted)
+- Anleitung zur selbstständigen Rekonstruktion von Interaktionen durch das LLM
+- Reduktion von Mehrdeutigkeiten durch klare Rollen- und Kontextdefinition
+
+### Verwendete Technologien, Mechanismen, Konzeptentscheidungen
+- Erweiterte Eingabemaske im Extension-UI zur Erfassung von Verhaltenshinweisen
+- Persistenz von Zusatzhinweisen und generiertem Output über chrome.storage.local
+- Separater API-Parameter zur Übergabe von Nutzer-Zusatzkontext (extra)
+- Erweiterter Prompt-Building-Mechanismus zur Zusammenführung von Struktur-, Stil- und Verhaltensinformationen
