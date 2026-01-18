@@ -1,5 +1,3 @@
-# Proof of Concepts
-
 ## 1. Auswahl von UI-Elementen über DOM-Interaction (Select Mode)
 
 ### Beschreibung
