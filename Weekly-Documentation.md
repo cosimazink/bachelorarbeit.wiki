@@ -24,3 +24,9 @@
 ## 3. KW
 - Struktur der Arbeit überarbeitet
 - Prompt Optimierung (Sicherheit/Qualität)
+- POC-04 screenshot
+
+## 4. KW
+- Anwendung: ausschließlich PNG & JPEG erlauben
+- Anwendung: Code-highlights hinzufügen
+- Design
