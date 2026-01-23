@@ -1,2 +1,2 @@
-<img alt="Style-Guide-Bachelorarbeit" src="https://github.com/user-attachments/assets/658f612a-c3aa-4f3c-b7a5-fc3ecebc0bf7" />
+<img alt="Styles" src="https://github.com/user-attachments/assets/695e0f18-bdc4-4c3e-ac3a-ac08b9da8380" />
 Erstellt am: 23.01.2026
