@@ -30,3 +30,4 @@
 - Anwendung: ausschließlich PNG & JPEG erlauben
 - Anwendung: Code-highlights hinzufügen
 - Design
+- Style-Guide erstellen
