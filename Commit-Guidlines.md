@@ -17,6 +17,7 @@
 - `build`: Commits, die das Build-System betreffen (z. B. Build-Tools, CI/CD, Abhängigkeiten, Versionierung)
 - `ops`: Commits, die operative Komponenten wie Infrastruktur, Deployment, Backup oder Recovery betreffen
 - `chore`: Sonstige Aufgaben, z. B. Änderungen an `.gitignore` oder an Konfigurationsdateien
+- `design`: Commits, die das Design betreffen
 
 ## Scopes (Geltungsbereiche)
 
