@@ -27,7 +27,10 @@
 - POC-04 screenshot
 
 ## 4. KW
-- Anwendung: ausschließlich PNG & JPEG erlauben
-- Anwendung: Code-highlights hinzufügen
+- Prototyping: ausschließlich PNG & JPEG erlauben
+- Prototyping: Code-highlights hinzufügen
 - Design
 - Style-Guide erstellen
+
+## 5. KW
+- Prototyping: Design umsetzen 
