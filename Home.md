@@ -19,6 +19,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [Proof of Concepts](https://github.com/cosimazink/bachelorarbeit/wiki/Proof-of-Concepts)
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
 - [Struktureller Aufbau der Ausarbeitung](https://github.com/cosimazink/bachelorarbeit/wiki/Struktureller-Aufbau-der-Ausarbeitung)
+- [Style Guide](https://github.com/cosimazink/bachelorarbeit/wiki/Style-Guide)
 - [User Flow](https://github.com/cosimazink/bachelorarbeit/wiki/User-Flow)
 - [Zielbild](https://github.com/cosimazink/bachelorarbeit/wiki/Zielbild)
 
