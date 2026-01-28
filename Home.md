@@ -15,6 +15,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [LLM im Vergleich](https://github.com/cosimazink/bachelorarbeit/wiki/Large-Language-Model-im-Vergleich)
 - [Marktrecherche](https://github.com/cosimazink/bachelorarbeit/wiki/Marktrecherche)
 - [Personas](https://github.com/cosimazink/bachelorarbeit/wiki/Personas)
+- [Prompt-Engineering](https://github.com/cosimazink/bachelorarbeit/wiki/Prompt-Engineering)
 - [Proof of Concepts](https://github.com/cosimazink/bachelorarbeit/wiki/Proof-of-Concepts)
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
 - [User Flow](https://github.com/cosimazink/bachelorarbeit/wiki/User-Flow)
