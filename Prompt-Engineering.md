@@ -5,9 +5,9 @@ Ziel des Prompt Engineerings ist die möglichst originalgetreue Rekonstruktion a
 Das LLM soll aus strukturierten DOM- und Style-Informationen eine eigenständige, lauffähige Webkomponente oder ein reduziertes HTML/CSS-Snippet generieren.
 
 ## Eingesetztes Modell & API-Konfiguration
-**Modell**: gpt-5.2
-**API**: OpenAI Responses API
-**Antwortformat**: json_schema (strict)
+**Modell**: gpt-5.2 <br>
+**API**: OpenAI Responses API <br>
+**Antwortformat**: json_schema (strict) <br>
 
 ### Zentrale Eigenschaften der Konfiguration
 - **Strict Schema Enforcement**: Das Modell darf ausschließlich JSON ausgeben, das exakt dem definierten Schema entspricht.
