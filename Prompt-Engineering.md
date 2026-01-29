@@ -57,6 +57,7 @@ Erstellung einer vollständig eigenständigen Webkomponente (Single-File), beste
 - Keine externen Libraries
 - Keine Frameworks
 - Keine Geschäftslogik
+
 Rekonstruktion ausschließlich auf visueller und struktureller Ebene <br>
 **Wichtiger Kontext für das Modell**: <br>
 „_You do NOT have access to the original JavaScript logic._“ <br>
