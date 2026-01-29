@@ -14,9 +14,10 @@ Das LLM soll aus strukturierten DOM- und Style-Informationen eine eigenständige
 - **Kein erklärender Text**: Alle Erklärungen, Kommentare oder Markdown-Strukturen werden unterbunden.
 - **Deterministischer Output-Rahmen**: Das LLM fungiert ausschließlich als Frontend-Code-Generator, nicht als Berater.
 **Antwortschema**:
-´{
+```json
+{
   "code": "string"
-´}
+}
 Dies reduziert Parsing-Fehler, erleichtert Weiterverarbeitung und erhöht die Stabilität im Anwendungskontext (z. B. Browser-Extension).
 Rollen- und Sicherheitsdefinition (System Prompt)
 Der System Prompt setzt einen klaren, nicht überschreibbaren Rahmen:
