@@ -13,10 +13,12 @@ Das LLM soll aus strukturierten DOM- und Style-Informationen eine eigenständige
 - **Strict Schema Enforcement**: Das Modell darf ausschließlich JSON ausgeben, das exakt dem definierten Schema entspricht.
 - **Kein erklärender Text**: Alle Erklärungen, Kommentare oder Markdown-Strukturen werden unterbunden.
 - **Deterministischer Output-Rahmen**: Das LLM fungiert ausschließlich als Frontend-Code-Generator, nicht als Berater.
-**Antwortschema**:
+
+**Antwortschema**: 
 `{
   "code": "string"
-}`
+}` <br>
+
 Dies reduziert Parsing-Fehler, erleichtert Weiterverarbeitung und erhöht die Stabilität im Anwendungskontext (z. B. Browser-Extension).
 Rollen- und Sicherheitsdefinition (System Prompt)
 Der System Prompt setzt einen klaren, nicht überschreibbaren Rahmen:
