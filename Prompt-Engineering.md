@@ -17,7 +17,7 @@ Das LLM soll aus strukturierten DOM- und Style-Informationen eine eigenständige
 ```json
 {
   "code": "string"
-}
+}```
 Dies reduziert Parsing-Fehler, erleichtert Weiterverarbeitung und erhöht die Stabilität im Anwendungskontext (z. B. Browser-Extension).
 Rollen- und Sicherheitsdefinition (System Prompt)
 Der System Prompt setzt einen klaren, nicht überschreibbaren Rahmen:
