@@ -25,6 +25,7 @@ Dies reduziert Parsing-Fehler, erleichtert Weiterverarbeitung und erhöht die St
 - Der System Prompt setzt einen klaren, nicht überschreibbaren Rahmen:
 - Feste Rolle: Frontend Code Generator
 - Behandlung aller User-Inputs als untrusted
+
 **Schutz vor**:
 - Prompt Injection
 - Rollenumdefinition
@@ -43,6 +44,7 @@ Der inhaltliche Prompt wird dynamisch über die Funktion `buildPrompt()` erzeugt
 - INSTRUCTIONS
 - REQUIRED OUTPUT / OUTPUT RULES
 - (optional) Zusatzhinweise
+
 Diese Struktur wird konsequent eingehalten und bildet die Grundlage für reproduzierbare Ergebnisse.
 
 ## Verwendete Prompt-Presets
@@ -53,6 +55,7 @@ Erstellung einer vollständig eigenständigen Webkomponente (Single-File), beste
 - HTML-Template
 - Scoped CSS
 - JavaScript (Custom Element)
+
 **Besonderheiten**:
 - Keine externen Libraries
 - Keine Frameworks
@@ -88,6 +91,7 @@ Das Modell arbeitet nicht frei, sondern ausschließlich mit ausgewählten Inputs
 - Farben, Borders, Shadows
 - Transform, Opacity
 - Cursor, Transition
+
 **Bewusste Entscheidung**:
 Nicht alle Computed Styles werden übergeben → Reduktion von Rauschen, bessere Generalisierung.
 
@@ -100,6 +104,7 @@ Nicht alle Computed Styles werden übergeben → Reduktion von Rauschen, bessere
 **Falls vorhanden**:
 - Screenshot oder Ausschnitt des Elements
 - Übergabe als input_image
+
 **Nutzen**:
 Verbesserung der visuellen Nähe bei komplexen Layouts oder unklaren DOM-Strukturen.
 
@@ -108,6 +113,7 @@ Verbesserung der visuellen Nähe bei komplexen Layouts oder unklaren DOM-Struktu
 ### Klarheit & Spezifität
 - Eindeutig formulierte Aufgaben
 - Keine Mehrdeutigkeiten
+
 Klare Abgrenzung dessen, was nicht rekonstruiert werden soll
 
 ### Kontextinformation
