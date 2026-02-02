@@ -35,3 +35,5 @@
 ## 5. KW
 - Prototyping: Design umsetzen 
 - Prompt Engineering verschriftlicht 
+
+## 6. KW
