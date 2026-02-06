@@ -1,10 +1,9 @@
 ## 1. Einleitung
 ### 1.1 Projektkontext 
-### 1.2 Problemstellung
 > - Forschungsfrage
 
-### 1.3 Zielsetzung
-1.4 Aufbau der Arbeit <br>
+### 1.2 Zielsetzung
+### 1.4 Gang der Arbeit <br>
 
 ## 2. Theoretischer Hintergrund
 ### 2.1 Technische Grundlagen von Browsererweiterungen
@@ -18,8 +17,7 @@
 > - Warum ist der Einsatz von LLMs im Frontend-Kontext spannend?
 > - Welche Entwicklungstrends oder Bedürfnisse greife ich auf?
 > - Designer entwerfen auf Basis visueller Eindrücke, die sie bewusst oder unbewusst wiederverwenden
-
-### 2.3 Marktanalyse
+> - Marktanalyse
 > - Unterschiede zu meiner Anwendung 
 > - Warum ist meine Lösung trotzdem sinnvoll und eigenständig?
 
