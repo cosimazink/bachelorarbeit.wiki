@@ -20,6 +20,7 @@ Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 - [Stakeholderanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Stakeholderanalyse)
 - [Struktureller Aufbau der Ausarbeitung](https://github.com/cosimazink/bachelorarbeit/wiki/Struktureller-Aufbau-der-Ausarbeitung)
 - [Style Guide](https://github.com/cosimazink/bachelorarbeit/wiki/Style-Guide)
+- [Systemarchitektur](https://github.com/cosimazink/bachelorarbeit/wiki/Systemarchitektur-der-Browsererweiterung)
 - [User Flow](https://github.com/cosimazink/bachelorarbeit/wiki/User-Flow)
 - [Zielbild](https://github.com/cosimazink/bachelorarbeit/wiki/Zielbild)
 
