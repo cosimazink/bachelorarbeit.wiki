@@ -37,3 +37,12 @@
 - Prompt Engineering verschriftlicht 
 
 ## 6. KW
+- wissenschaftliche Ausarbeitung 
+- Quellensuche 
+
+## 7. KW
+- wissenschaftliche Ausarbeitung 
+
+## 8. KW
+- wissenschaftliche Ausarbeitung 
+- Systemarchitektur Abbildung erstellt
