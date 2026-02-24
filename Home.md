@@ -8,6 +8,7 @@
 ## Übersicht des Wiki
 Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt.
 ### Grundlegende Dokumentationen, Planungen und Architektur Skizzen:
+- [Analyse der Rekonstruktionsfähigkeiten](https://github.com/cosimazink/bachelorarbeit/wiki/Analyse-der-Rekonstruktionsfähigkeiten)
 - [Anforderungsanalyse](https://github.com/cosimazink/bachelorarbeit/wiki/Anforderungsanalyse)
 - [Architecture Decision Records](https://github.com/cosimazink/bachelorarbeit/wiki/Architecture-Decision-Records)
 - [Concept Map](https://github.com/cosimazink/bachelorarbeit/wiki/Concept-Map)
