@@ -891,3 +891,5 @@
 </body>
 </html>
 
+<img width="553" height="635" alt="Bildschirmfoto 2026-02-25 um 11 02 54" src="https://github.com/user-attachments/assets/9b830da3-a905-4e11-b8c5-baef4172e55a" />
+<img width="553" height="660" alt="Bildschirmfoto 2026-02-25 um 10 49 22" src="https://github.com/user-attachments/assets/7b8a1bf2-ab0d-45e1-a6a1-aeccf7abd660" />
