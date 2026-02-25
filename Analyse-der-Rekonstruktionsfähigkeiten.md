@@ -1,6 +1,7 @@
 ## Leichtes Element:
 
 ### Payload:
+```
 {
   "attributes": {
     "data-active": "",
@@ -226,6 +227,7 @@
   "tagName": "A",
   "version": "prototype01.v2"
 }
+```
 
 ### Generierter Code:
 <!doctype html>
