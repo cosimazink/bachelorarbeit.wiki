@@ -893,3 +893,571 @@
 
 <img width="553" height="635" alt="Bildschirmfoto 2026-02-25 um 11 02 54" src="https://github.com/user-attachments/assets/9b830da3-a905-4e11-b8c5-baef4172e55a" />
 <img width="553" height="660" alt="Bildschirmfoto 2026-02-25 um 10 49 22" src="https://github.com/user-attachments/assets/7b8a1bf2-ab0d-45e1-a6a1-aeccf7abd660" />
+
+## Schweres Element: 
+
+### Payload:
+{
+  "attributes": {
+    "aria-expanded": "false",
+    "aria-haspopup": "dialog",
+    "aria-labelledby": "bento-card-title-billing",
+    "data-bento-card-hover-class": "modular-solutions-bento__card-billing--hover",
+    "data-bento-card-root": "true",
+    "type": "button"
+  },
+  "boundingClientRect": {
+    "bottom": 753.859375,
+    "height": 676,
+    "left": 1077.5,
+    "right": 1477.5,
+    "top": 77.859375,
+    "width": 400,
+    "x": 1077.5,
+    "y": 77.859375
+  },
+  "capturedAt": "2026-02-25T13:41:16.161Z",
+  "classes": [
+    "modular-solutions-bento-card",
+    "modular-solutions-bento__card-billing"
+  ],
+  "id": null,
+  "innerText": "Aktivieren Sie das passende Abrechnungsmodell\nPro-Plan\nWird monatlich abgerechnet\nToken\n0,01 € pro 1.000 Einheiten\nNutzungszähler\nIn den letzten 30 Tagen verwendete Token\n2.010.569.010",
+  "outerHTML": "<button type=\"button\" class=\"modular-solutions-bento-card modular-solutions-bento__card-billing\" data-bento-card-hover-class=\"modular-solutions-bento__card-billing--hover\" data-bento-card-root=\"true\" aria-labelledby=\"bento-card-title-billing\" aria-expanded=\"false\" aria-haspopup=\"dialog\" style=\"--card-shift-x: -3.550295857988166px; --card-shift-y: -6px; --card-grow-x: 3.550295857988166px; --card-grow-y: 6px;\"><div class=\"modular-solutions-bento-card__dialog-entry\"><div class=\"modular-solutions-bento-card__dialog-entry-wrapper\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M13.75 6.75L10.25 6.75L10.25 5L15.5 5L15.5 10.25L13.75 10.25L13.75 6.75Z\"></path><path d=\"M6.75 10.25L5 10.25L5 15.5L10.25 15.5L10.25 13.75L6.75 13.75L6.75 10.25Z\"></path></svg></div></div><div class=\"modular-solutions-bento-card__text\"><h3 class=\"hds-heading modular-solutions-bento-card__title hds-heading--md\" id=\"bento-card-title-billing\">Aktivieren Sie das passende Abrechnungsmodell</h3></div><div class=\"modular-solutions-bento-card__border\"><div class=\"modular-solutions-bento-card__border-color\"><div class=\"modular-solutions-bento-card__border-color-gradient\" style=\"--card-mouse-x: -200px; --card-mouse-y: 65.90753424657531px;\"></div></div></div><div class=\"modular-solutions-bento-card__inner\"><div class=\"modular-solutions-bento-card__content\"><div class=\"modular-solutions-bento-card__content-inner\"><div class=\"modular-solutions-bento-card__graphic\"><div class=\"billing-plan-graphic__wrapper\" style=\"--progress: 1;\"><div class=\"billing-plan-graphic__background\"><div class=\"billing-plan-graphic__background-gradient-1\"></div><div class=\"billing-plan-graphic__background-gradient-2\"></div><div class=\"billing-plan-graphic__background-gradient-3\"></div><div class=\"billing-plan-graphic__background-gradient-4\"></div></div><div class=\"billing-plan-graphic__plan-grid\" role=\"img\" aria-label=\"Nutzungsbasierte Abrechnung für einen Pro-Plan mit einem Zähler für Token-Kosten und Nutzung und einem Balkendiagramm mit der Anzahl der in den letzten 30 Tagen verwendeten Token.\"><div class=\"dom-graphic dom-graphic--variant-card\" style=\"--graphic-source-width:306px;--graphic-source-height:169px;--graphic-aspect-ratio:306 / 169;--graphic-scale:1;--graphic-max-width:306px\" aria-hidden=\"true\"><div class=\"dom-graphic__content\"><div class=\"billing-plan-graphic__plan-content\"><div class=\"billing-plan-graphic__plan-overview\"><div class=\"billing-plan-graphic__icon-wrapper\"><svg width=\"19\" height=\"22\" viewBox=\"0 0 19 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"billing-plan-graphic__icon\"><circle cx=\"9.49984\" cy=\"9.03817\" r=\"2.10572\" fill=\"currentColor\"></circle><path d=\"m5.24446 14.8277 8.11104 5.2102m2.1787-7.1237c-2.1407 3.3326-6.5777 4.2988-9.91026 2.1581-3.33257-2.1407-4.29876-6.57765-2.15807-9.91022C5.60657 1.82952 10.0435.863324 13.3761 3.00402c3.3326 2.1407 4.2987 6.57765 2.1581 9.91018Z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"></path></svg></div><div class=\"billing-plan-graphic__plan-text\"><div class=\"billing-plan-graphic__plan-name\">Pro-Plan</div><div class=\"billing-plan-graphic__plan-cadence\">Wird monatlich abgerechnet</div></div></div><div class=\"billing-plan-graphic__plan-item\"><div class=\"billing-plan-graphic__item-title\">Token</div><div class=\"billing-plan-graphic__item-details\"><span class=\"tabular-nums--tight\">0,01&nbsp;€</span> pro <span class=\"tabular-nums--tight\">1.000</span>&nbsp;Einheiten</div></div><div class=\"billing-plan-graphic__usage\"><div class=\"billing-plan-graphic__usage-info\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"billing-plan-graphic__usage-icon\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M5.99999 2.24167c-2.45306 0-4.44166 1.98861-4.44166 4.44167 0 .8816.25594 1.70145.69807 2.39167h7.48719c.44211-.69022.69811-1.51007.69811-2.39167 0-2.45306-1.98864-4.44167-4.44171-4.44167M10.2677 10.1c.7502-.93588 1.199-2.12386 1.199-3.41666 0-3.01916-2.44755-5.46667-5.46671-5.46667-3.01915 0-5.466665 2.44751-5.466665 5.46667 0 1.2928.448758 2.48078 1.198995 3.41666z\" fill=\"currentColor\"></path><path d=\"M7.76132 4.42004c.10393-.09677.23665-.14405.36869-.14236.13385.00171.26701.05373.3688.15552.10436.10436.15641.24169.15555.37894-.0008.12868-.0481.25728-.14238.35855l-2.44667 2.6279c-.13315.14301-.31448.21329-.49495.20995-.16437-.00304-.32802-.06716-.45388-.19301-.12934-.12934-.19347-.29861-.19312-.46755.00037-.17592.07066-.35149.21006-.48128z\" fill=\"currentColor\"></path></svg><span class=\"billing-plan-graphic__usage-text\">Nutzungszähler</span></div><div class=\"billing-plan-graphic__usage-bar\"><div class=\"billing-plan-graphic__usage-progress-wrapper\"><div class=\"billing-plan-graphic__usage-progress\"></div></div></div></div></div></div></div><div class=\"dom-graphic dom-graphic--variant-card\" style=\"--graphic-source-width:306px;--graphic-source-height:224px;--graphic-aspect-ratio:306 / 224;--graphic-scale:1;--graphic-max-width:306px\" aria-hidden=\"true\"><div class=\"dom-graphic__content\"><div class=\"billing-plan-graphic__chart-header\"><div class=\"billing-plan-graphic__chart-period\">In den letzten <span class=\"tabular-nums--tight\">30</span>&nbsp;Tagen verwendete Token</div><div class=\"billing-plan-graphic__chart-title tabular-nums--tight\">2.010.569.010</div></div><div class=\"billing-plan-graphic__chart\"><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:0;--bar-total:31;--bar-target-scale:0.04697986577181208\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:1;--bar-total:31;--bar-target-scale:0.08053691275167785\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:2;--bar-total:31;--bar-target-scale:0.15436241610738255\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:3;--bar-total:31;--bar-target-scale:0.2214765100671141\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:4;--bar-total:31;--bar-target-scale:0.31543624161073824\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:5;--bar-total:31;--bar-target-scale:0.44966442953020136\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:6;--bar-total:31;--bar-target-scale:0.2483221476510067\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:7;--bar-total:31;--bar-target-scale:0.28859060402684567\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:8;--bar-total:31;--bar-target-scale:0.12751677852348994\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:9;--bar-total:31;--bar-target-scale:0.08053691275167785\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:10;--bar-total:31;--bar-target-scale:0.33557046979865773\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:11;--bar-total:31;--bar-target-scale:0.28859060402684567\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:12;--bar-total:31;--bar-target-scale:0.40939597315436244\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:13;--bar-total:31;--bar-target-scale:0.5234899328859061\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:14;--bar-total:31;--bar-target-scale:0.4228187919463087\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:15;--bar-total:31;--bar-target-scale:0.7583892617449665\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:16;--bar-total:31;--bar-target-scale:1\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:17;--bar-total:31;--bar-target-scale:0.5302013422818792\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:18;--bar-total:31;--bar-target-scale:0.40268456375838924\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:19;--bar-total:31;--bar-target-scale:0.2684563758389262\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:20;--bar-total:31;--bar-target-scale:0.33557046979865773\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:21;--bar-total:31;--bar-target-scale:0.3691275167785235\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:22;--bar-total:31;--bar-target-scale:0.3221476510067114\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:23;--bar-total:31;--bar-target-scale:0.47651006711409394\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:24;--bar-total:31;--bar-target-scale:0.5906040268456376\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:25;--bar-total:31;--bar-target-scale:0.6375838926174496\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:26;--bar-total:31;--bar-target-scale:0.7449664429530202\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:27;--bar-total:31;--bar-target-scale:0.5704697986577181\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:28;--bar-total:31;--bar-target-scale:0.44966442953020136\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:29;--bar-total:31;--bar-target-scale:0.40939597315436244\"></div><div class=\"billing-plan-graphic__bar\" style=\"--bar-index:30;--bar-total:31;--bar-target-scale:0.5234899328859061\"></div></div></div></div></div></div></div></div></div></div></button>",
+  "parent": {
+    "classes": [
+      "modular-solutions-bento__layout"
+    ],
+    "tagName": "DIV"
+  },
+  "selectorHint": "div.modular-solutions-bento > div.modular-solutions-bento__content > div.modular-solutions-bento__layout > button.modular-solutions-bento-card.modular-solutions-bento__card-billing:nth-of-type(2)",
+  "states": {
+    "focus": {
+      "alignItems": "normal",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundPosition": "0% 0%",
+      "backgroundRepeat": "repeat",
+      "backgroundSize": "auto",
+      "border": "0px none rgb(0, 0, 0)",
+      "borderBottom": "0px none rgb(0, 0, 0)",
+      "borderLeft": "0px none rgb(0, 0, 0)",
+      "borderRadius": "0px",
+      "borderRight": "0px none rgb(0, 0, 0)",
+      "borderTop": "0px none rgb(0, 0, 0)",
+      "bottom": "0px",
+      "boxShadow": "none",
+      "boxSizing": "border-box",
+      "color": "rgb(0, 0, 0)",
+      "columnGap": "normal",
+      "cursor": "pointer",
+      "display": "flex",
+      "flexDirection": "row",
+      "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+      "fontSize": "16px",
+      "fontStyle": "normal",
+      "fontWeight": "400",
+      "gap": "normal",
+      "gridColumn": "auto",
+      "gridRow": "auto",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "height": "676px",
+      "justifyContent": "normal",
+      "left": "0px",
+      "letterSpacing": "normal",
+      "lineHeight": "normal",
+      "margin": "0px",
+      "marginBottom": "0px",
+      "marginLeft": "0px",
+      "marginRight": "0px",
+      "marginTop": "0px",
+      "opacity": "1",
+      "overflow": "visible",
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "position": "relative",
+      "right": "0px",
+      "rowGap": "normal",
+      "textAlign": "start",
+      "textDecoration": "none",
+      "textTransform": "none",
+      "top": "0px",
+      "transform": "none",
+      "transition": "z-index 0.1s steps(1)",
+      "whiteSpace": "normal",
+      "width": "400px",
+      "zIndex": "auto"
+    },
+    "hover": {
+      "alignItems": "normal",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundPosition": "0% 0%",
+      "backgroundRepeat": "repeat",
+      "backgroundSize": "auto",
+      "border": "0px none rgb(0, 0, 0)",
+      "borderBottom": "0px none rgb(0, 0, 0)",
+      "borderLeft": "0px none rgb(0, 0, 0)",
+      "borderRadius": "0px",
+      "borderRight": "0px none rgb(0, 0, 0)",
+      "borderTop": "0px none rgb(0, 0, 0)",
+      "bottom": "0px",
+      "boxShadow": "none",
+      "boxSizing": "border-box",
+      "color": "rgb(0, 0, 0)",
+      "columnGap": "normal",
+      "cursor": "pointer",
+      "display": "flex",
+      "flexDirection": "row",
+      "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+      "fontSize": "16px",
+      "fontStyle": "normal",
+      "fontWeight": "400",
+      "gap": "normal",
+      "gridColumn": "auto",
+      "gridRow": "auto",
+      "gridTemplateColumns": "none",
+      "gridTemplateRows": "none",
+      "height": "676px",
+      "justifyContent": "normal",
+      "left": "0px",
+      "letterSpacing": "normal",
+      "lineHeight": "normal",
+      "margin": "0px",
+      "marginBottom": "0px",
+      "marginLeft": "0px",
+      "marginRight": "0px",
+      "marginTop": "0px",
+      "opacity": "1",
+      "overflow": "visible",
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "position": "relative",
+      "right": "0px",
+      "rowGap": "normal",
+      "textAlign": "start",
+      "textDecoration": "none",
+      "textTransform": "none",
+      "top": "0px",
+      "transform": "none",
+      "transition": "z-index 0.1s steps(1)",
+      "whiteSpace": "normal",
+      "width": "400px",
+      "zIndex": "auto"
+    }
+  },
+  "styles": {
+    "alignItems": "normal",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "none",
+    "backgroundPosition": "0% 0%",
+    "backgroundRepeat": "repeat",
+    "backgroundSize": "auto",
+    "border": "0px none rgb(0, 0, 0)",
+    "borderBottom": "0px none rgb(0, 0, 0)",
+    "borderLeft": "0px none rgb(0, 0, 0)",
+    "borderRadius": "0px",
+    "borderRight": "0px none rgb(0, 0, 0)",
+    "borderTop": "0px none rgb(0, 0, 0)",
+    "bottom": "0px",
+    "boxShadow": "none",
+    "boxSizing": "border-box",
+    "color": "rgb(0, 0, 0)",
+    "columnGap": "normal",
+    "cursor": "pointer",
+    "display": "flex",
+    "flexDirection": "row",
+    "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+    "fontSize": "16px",
+    "fontStyle": "normal",
+    "fontWeight": "400",
+    "gap": "normal",
+    "gridColumn": "auto",
+    "gridRow": "auto",
+    "gridTemplateColumns": "none",
+    "gridTemplateRows": "none",
+    "height": "676px",
+    "justifyContent": "normal",
+    "left": "0px",
+    "letterSpacing": "normal",
+    "lineHeight": "normal",
+    "margin": "0px",
+    "marginBottom": "0px",
+    "marginLeft": "0px",
+    "marginRight": "0px",
+    "marginTop": "0px",
+    "opacity": "1",
+    "overflow": "visible",
+    "overflowX": "visible",
+    "overflowY": "visible",
+    "padding": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "paddingTop": "0px",
+    "position": "relative",
+    "right": "0px",
+    "rowGap": "normal",
+    "textAlign": "start",
+    "textDecoration": "none",
+    "textTransform": "none",
+    "top": "0px",
+    "transform": "none",
+    "transition": "z-index 0.1s steps(1)",
+    "whiteSpace": "normal",
+    "width": "400px",
+    "zIndex": "auto"
+  },
+  "tagName": "BUTTON",
+  "version": "prototype01.v2"
+}
+
+### Generierter Code:
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bento Billing Card</title>
+  <style>
+    :root{color-scheme:light;}
+    html,body{height:100%;}
+    body{margin:0;display:grid;place-items:center;background:#f6f7fb;font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";}
+  </style>
+</head>
+<body>
+  <bento-billing-card></bento-billing-card>
+
+  <script>
+    class BentoBillingCard extends HTMLElement {
+      constructor(){
+        super();
+        this.attachShadow({mode:'open'});
+        this.shadowRoot.innerHTML = `
+          <style>
+            :host{display:block;}
+            .card{
+              width:400px;
+              height:676px;
+              padding:0;
+              border:0;
+              background:transparent;
+              cursor:pointer;
+              position:relative;
+              font:inherit;
+              text-align:left;
+              -webkit-tap-highlight-color: transparent;
+              transition: transform .2s ease, filter .2s ease;
+              outline:none;
+            }
+
+            /* Outer container */
+            .surface{
+              position:relative;
+              width:100%;
+              height:100%;
+              border-radius:10px;
+              overflow:hidden;
+              background: #fff;
+              box-shadow: 0 0 0 1px rgba(18, 20, 30, 0.06) inset;
+            }
+
+            /* Subtle top white and lower colorful glow like screenshot */
+            .bg{
+              position:absolute; inset:0;
+              background:
+                radial-gradient(500px 380px at 50% 75%, rgba(128,95,255,.45), rgba(128,95,255,0) 60%),
+                radial-gradient(420px 320px at 12% 55%, rgba(255,160,64,.55), rgba(255,160,64,0) 60%),
+                radial-gradient(420px 320px at 85% 62%, rgba(255,108,160,.55), rgba(255,108,160,0) 60%),
+                linear-gradient(180deg, #ffffff 0%, #ffffff 34%, #f6f7ff 60%, #eef0ff 100%);
+              filter: saturate(1.1);
+            }
+
+            /* border with hover radial highlight */
+            .border{
+              position:absolute; inset:0;
+              border-radius:10px;
+              pointer-events:none;
+            }
+            .border::before{
+              content:"";
+              position:absolute; inset:0;
+              border-radius:10px;
+              padding:1px;
+              background: linear-gradient(180deg, rgba(18,20,30,.10), rgba(18,20,30,.06));
+              -webkit-mask:
+                linear-gradient(#000 0 0) content-box,
+                linear-gradient(#000 0 0);
+              -webkit-mask-composite: xor;
+              mask-composite: exclude;
+              opacity:.9;
+            }
+            .border::after{
+              content:"";
+              position:absolute; inset:-1px;
+              border-radius:12px;
+              background: radial-gradient(220px 220px at var(--mx, -200px) var(--my, -200px), rgba(120,100,255,.50), rgba(120,100,255,0) 60%);
+              opacity:0;
+              transition: opacity .18s ease;
+            }
+
+            .content{
+              position:relative;
+              height:100%;
+              padding:26px 22px 22px;
+              display:flex;
+              flex-direction:column;
+              gap:18px;
+            }
+
+            .topbar{
+              position:absolute;
+              top:18px;
+              right:18px;
+              width:38px;
+              height:38px;
+              border-radius:8px;
+              display:grid;
+              place-items:center;
+              background: rgba(246,247,255,.9);
+              box-shadow: 0 1px 0 rgba(18,20,30,.04) inset;
+              color:#5b5ee6;
+            }
+            .topbar svg{display:block; width:18px; height:18px; opacity:.9;}
+
+            h3{
+              margin:0;
+              font-size:30px;
+              line-height:1.14;
+              letter-spacing:-0.02em;
+              color:#0f172a;
+              font-weight:650;
+              padding-right:54px;
+            }
+
+            .inner{
+              margin-top:4px;
+              display:flex;
+              flex-direction:column;
+              gap:14px;
+              padding:0 8px;
+            }
+
+            .panel{
+              background: rgba(255,255,255,.92);
+              border-radius:6px;
+              padding:16px;
+              box-shadow:
+                0 1px 0 rgba(18,20,30,.05) inset,
+                0 8px 22px rgba(18,20,30,.08);
+              border:1px solid rgba(18,20,30,.06);
+            }
+
+            .planRow{display:flex; align-items:center; gap:12px; padding-bottom:10px; border-bottom:1px solid rgba(18,20,30,.07); margin-bottom:10px;}
+            .iconBox{
+              width:44px;height:44px;border-radius:8px;
+              background: linear-gradient(180deg, rgba(99,102,241,.12), rgba(99,102,241,.05));
+              display:grid; place-items:center;
+              color:#5b5ee6;
+              box-shadow: 0 1px 0 rgba(18,20,30,.05) inset;
+            }
+            .iconBox svg{width:22px;height:22px;}
+            .planText{display:flex; flex-direction:column; gap:2px;}
+            .planName{font-weight:650; color:#111827; font-size:15px;}
+            .planCadence{color:#6b7280; font-size:13px;}
+
+            .itemTitle{font-weight:650; color:#111827; font-size:13px; margin-bottom:4px;}
+            .itemDetails{color:#4b5563; font-size:13px;}
+            .tabular{font-variant-numeric: tabular-nums;}
+
+            .usage{
+              margin-top:10px;
+              display:flex;
+              flex-direction:column;
+              gap:10px;
+            }
+            .usageInfo{display:flex; align-items:center; gap:8px; color:#111827; font-weight:650; font-size:13px;}
+            .usageInfo svg{width:14px;height:14px; color:#111827; opacity:.85;}
+
+            .progressTrack{
+              height:10px;
+              border-radius:999px;
+              background: rgba(99,102,241,.08);
+              overflow:hidden;
+            }
+            .progressFill{
+              width:80%;
+              height:100%;
+              border-radius:999px;
+              background: linear-gradient(90deg, #5b5ee6 0%, #8b5cf6 35%, #ff4fd8 60%, #ffb44a 100%);
+              box-shadow: 0 0 0 1px rgba(255,255,255,.25) inset;
+              transform-origin:left;
+              transform: scaleX(var(--progress, 1));
+              transition: transform .6s cubic-bezier(.2,.8,.2,1);
+            }
+
+            .chartHeader{display:flex; flex-direction:column; gap:6px; margin-bottom:14px;}
+            .chartPeriod{color:#4b5563; font-size:13px;}
+            .chartTitle{color:#111827; font-weight:700; font-size:18px; letter-spacing:-.01em;}
+
+            .chart{
+              height:210px;
+              display:flex;
+              align-items:flex-end;
+              gap:4px;
+              padding:6px 4px 2px;
+            }
+            .bar{
+              width:6px;
+              border-radius:3px 3px 2px 2px;
+              background: rgba(91,94,230,.85);
+              height: calc(8px + (180px * var(--s, .2)));
+              opacity:.95;
+              transform: translateY(0);
+            }
+
+            /* Hover / focus */
+            .card:hover .border::after{opacity:1;}
+            .card:hover{transform: translateY(-2px);}
+            .card:focus-visible .surface{
+              box-shadow:
+                0 0 0 3px rgba(99,102,241,.35),
+                0 0 0 1px rgba(18,20,30,.06) inset;
+            }
+
+            /* Slight lift of panels on hover */
+            .card:hover .panel{box-shadow: 0 1px 0 rgba(18,20,30,.05) inset, 0 14px 28px rgba(18,20,30,.12);}
+
+            @media (max-width: 440px){
+              .card{width: min(400px, calc(100vw - 24px));}
+            }
+          </style>
+
+          <button class="card" type="button" aria-haspopup="dialog" aria-expanded="false" aria-labelledby="title">
+            <div class="surface">
+              <div class="bg"></div>
+              <div class="border"></div>
+
+              <div class="topbar" aria-hidden="true" title="Dialog öffnen">
+                <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M13.75 6.75L10.25 6.75L10.25 5L15.5 5L15.5 10.25L13.75 10.25L13.75 6.75Z" fill="currentColor"></path>
+                  <path d="M6.75 10.25L5 10.25L5 15.5L10.25 15.5L10.25 13.75L6.75 13.75L6.75 10.25Z" fill="currentColor"></path>
+                </svg>
+              </div>
+
+              <div class="content">
+                <h3 id="title">Aktivieren Sie<br/>das passende<br/>Abrechnungsmodell</h3>
+
+                <div class="inner">
+                  <div class="panel" style="--progress:1">
+                    <div class="planRow">
+                      <div class="iconBox" aria-hidden="true">
+                        <svg width="19" height="22" viewBox="0 0 19 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="9.49984" cy="9.03817" r="2.10572" fill="currentColor"></circle>
+                          <path d="m5.24446 14.8277 8.11104 5.2102m2.1787-7.1237c-2.1407 3.3326-6.5777 4.2988-9.91026 2.1581-3.33257-2.1407-4.29876-6.57765-2.15807-9.91022C5.60657 1.82952 10.0435.863324 13.3761 3.00402c3.3326 2.1407 4.2987 6.57765 2.1581 9.91018Z" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+                        </svg>
+                      </div>
+                      <div class="planText">
+                        <div class="planName">Pro-Plan</div>
+                        <div class="planCadence">Wird monatlich abgerechnet</div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="itemTitle">Token</div>
+                      <div class="itemDetails"><span class="tabular">0,01&nbsp;€</span> pro <span class="tabular">1.000</span>&nbsp;Einheiten</div>
+                    </div>
+
+                    <div class="usage">
+                      <div class="usageInfo">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M5.99999 2.24167c-2.45306 0-4.44166 1.98861-4.44166 4.44167 0 .8816.25594 1.70145.69807 2.39167h7.48719c.44211-.69022.69811-1.51007.69811-2.39167 0-2.45306-1.98864-4.44167-4.44171-4.44167M10.2677 10.1c.7502-.93588 1.199-2.12386 1.199-3.41666 0-3.01916-2.44755-5.46667-5.46671-5.46667-3.01915 0-5.466665 2.44751-5.466665 5.46667 0 1.2928.448758 2.48078 1.198995 3.41666z" fill="currentColor"></path>
+                          <path d="M7.76132 4.42004c.10393-.09677.23665-.14405.36869-.14236.13385.00171.26701.05373.3688.15552.10436.10436.15641.24169.15555.37894-.0008.12868-.0481.25728-.14238.35855l-2.44667 2.6279c-.13315.14301-.31448.21329-.49495.20995-.16437-.00304-.32802-.06716-.45388-.19301-.12934-.12934-.19347-.29861-.19312-.46755.00037-.17592.07066-.35149.21006-.48128z" fill="currentColor"></path>
+                        </svg>
+                        <span>Nutzungszähler</span>
+                      </div>
+                      <div class="progressTrack" aria-hidden="true">
+                        <div class="progressFill"></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="panel">
+                    <div class="chartHeader">
+                      <div class="chartPeriod">In den letzten <span class="tabular">30</span>&nbsp;Tagen verwendete Token</div>
+                      <div class="chartTitle tabular">2.010.569.010</div>
+                    </div>
+                    <div class="chart" aria-hidden="true">
+                      ${Array.from({length:31}).map((_,i)=>`<div class="bar" style="--s:${this._barScale(i)}"></div>`).join('')}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </button>
+        `;
+      }
+
+      _barScale(i){
+        const scales = [
+          0.0469798658,0.0805369128,0.1543624161,0.2214765101,0.3154362416,
+          0.4496644295,0.2483221477,0.2885906040,0.1275167785,0.0805369128,
+          0.3355704698,0.2885906040,0.4093959732,0.5234899329,0.4228187919,
+          0.7583892617,1.0,0.5302013423,0.4026845638,0.2684563758,
+          0.3355704698,0.3691275168,0.3221476510,0.4765100671,0.5906040268,
+          0.6375838926,0.7449664430,0.5704697987,0.4496644295,0.4093959732,
+          0.5234899329
+        ];
+        return (scales[i] ?? 0.2).toFixed(6);
+      }
+
+      connectedCallback(){
+        const btn = this.shadowRoot.querySelector('button.card');
+        const border = this.shadowRoot.querySelector('.border');
+        const progress = this.shadowRoot.querySelector('.progressFill');
+
+        // Animate progress fill in
+        requestAnimationFrame(()=>{
+          progress.style.setProperty('--progress','1');
+          progress.style.transform = 'scaleX(1)';
+        });
+
+        const move = (ev)=>{
+          const r = btn.getBoundingClientRect();
+          const x = ev.clientX - r.left;
+          const y = ev.clientY - r.top;
+          border.style.setProperty('--mx', `${x}px`);
+          border.style.setProperty('--my', `${y}px`);
+        };
+        btn.addEventListener('pointermove', move);
+        btn.addEventListener('pointerleave', ()=>{
+          border.style.setProperty('--mx', `-200px`);
+          border.style.setProperty('--my', `-200px`);
+        });
+
+        // Fake dialog interaction: toggle aria-expanded for visual parity
+        btn.addEventListener('click', ()=>{
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+        });
+      }
+    }
+
+    customElements.define('bento-billing-card', BentoBillingCard);
+  </script>
+</body>
+</html>
+
+<img width="413" height="689" alt="UI-Element-schwer-Rekonstruktion" src="https://github.com/user-attachments/assets/8792a289-e796-45e8-8f52-cf562d101f87" />
+<img width="413" height="689" alt="UI-Element-schwer" src="https://github.com/user-attachments/assets/e22ed928-482b-4d2f-8838-bbac6b7e825d" />
