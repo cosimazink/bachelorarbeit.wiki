@@ -230,6 +230,7 @@
 ```
 
 ### Generierter Code:
+```
 <!doctype html>
 <html lang="de">
 <head>
@@ -380,7 +381,8 @@
   </script>
 </body>
 </html>
-
+```
+<br>
 <img width="230" height="57" alt="UI-Element-leicht-Rekonstruktion" src="https://github.com/user-attachments/assets/38b8dbd3-07d1-4f80-ad27-5b2303be6cfe" />
 <img width="216" height="57" alt="UI-Element-leicht" src="https://github.com/user-attachments/assets/1dae9e85-6056-4f5b-bcb7-4d8bc3c90ef4" />
 
@@ -388,6 +390,7 @@
 ## Mittleres Element:
 
 ### Payload:
+```
 {
   "attributes": {},
   "boundingClientRect": {
@@ -560,8 +563,10 @@
   "tagName": "DIV",
   "version": "prototype01.v2"
 }
+```
 
 ### Generierter Code:
+```
 <!doctype html>
 <html lang="de">
 <head>
@@ -892,13 +897,15 @@
   </script>
 </body>
 </html>
-
+```
+<br>
 <img width="553" height="635" alt="Bildschirmfoto 2026-02-25 um 11 02 54" src="https://github.com/user-attachments/assets/9b830da3-a905-4e11-b8c5-baef4172e55a" />
 <img width="553" height="660" alt="Bildschirmfoto 2026-02-25 um 10 49 22" src="https://github.com/user-attachments/assets/7b8a1bf2-ab0d-45e1-a6a1-aeccf7abd660" />
 
 ## Schweres Element: 
 
 ### Payload:
+```
 {
   "attributes": {
     "aria-expanded": "false",
@@ -1124,8 +1131,10 @@
   "tagName": "BUTTON",
   "version": "prototype01.v2"
 }
+```
 
 ### Generierter Code:
+```
 <!doctype html>
 <html lang="de">
 <head>
@@ -1460,6 +1469,7 @@
   </script>
 </body>
 </html>
-
+```
+<br>
 <img width="413" height="689" alt="UI-Element-schwer-Rekonstruktion" src="https://github.com/user-attachments/assets/8792a289-e796-45e8-8f52-cf562d101f87" />
 <img width="413" height="689" alt="UI-Element-schwer" src="https://github.com/user-attachments/assets/e22ed928-482b-4d2f-8838-bbac6b7e825d" />
