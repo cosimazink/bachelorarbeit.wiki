@@ -14,10 +14,10 @@ Im Rahmen der Evaluation wurden drei UI-Elemente unterschiedlicher Komplexität 
 Strukturell korrekt rekonstruiert, Detailabweichungen bei kleinen visuellen Elementen.
 
 <br>
-<img width="216" height="57" alt="UI-Element-leicht" src="https://github.com/user-attachments/assets/1dae9e85-6056-4f5b-bcb7-4d8bc3c90ef4" />
+<img width="500" alt="UI-Element-leicht" src="https://github.com/user-attachments/assets/1dae9e85-6056-4f5b-bcb7-4d8bc3c90ef4" />
 <br>Originales UI-Element <br>
 
-<img width="230" height="57" alt="UI-Element-leicht-Rekonstruktion" src="https://github.com/user-attachments/assets/38b8dbd3-07d1-4f80-ad27-5b2303be6cfe" />
+<img width="500" alt="UI-Element-leicht-Rekonstruktion" src="https://github.com/user-attachments/assets/38b8dbd3-07d1-4f80-ad27-5b2303be6cfe" />
 <br>Rekonstruiertes UI-Element
 
 ### Payload:
