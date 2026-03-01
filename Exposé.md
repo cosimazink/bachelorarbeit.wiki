@@ -24,7 +24,7 @@ Die zunehmende Integration von KI-basierten Tools in den Web-Entwicklungsprozess
 
 ## Methodisches Vorgehen
 
-Das Projekt folgt einem iterativ-explorativen Vorgehen und beinhaltet sowohl technische als auch wissenschaftliche Bestandteile. <br>
+Das Projekt folgt einem iterativ-inkrementellen Vorgehen und beinhaltet sowohl technische als auch wissenschaftliche Bestandteile. <br>
 
 **Phasen:**
 - Konzeption & wissenschaftliche Fundierung 
